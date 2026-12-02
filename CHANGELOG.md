@@ -6,6 +6,8 @@ account menu; releasing is in [docs/deploy.md](docs/deploy.md#numbering-a-releas
 
 ## Unreleased
 
+- Security: the library behind the app's live updates (websocket-driver) is updated for a critical flaw that let
+  a crafted message corrupt data or slow the server down.
 - Put a recipe's ingredients in order: ⇅ Reorder in the form lets you drag them, as the steps already could.
 - Fixed: a recipe's ingredients keep their order. Before, changing an ingredient's amount could move it to the end
   of the list.
