@@ -6,6 +6,8 @@ account menu; releasing is in [docs/deploy.md](docs/deploy.md#numbering-a-releas
 
 ## Unreleased
 
+- Security: the web server (Puma) is updated again, for five more security fixes, among them how it writes request
+  data to its logs. It also now refuses some malformed requests.
 - Security: the library behind the app's live updates (websocket-driver) is updated for a critical flaw that let
   a crafted message corrupt data or slow the server down.
 - Put a recipe's ingredients in order: ⇅ Reorder in the form lets you drag them, as the steps already could.
