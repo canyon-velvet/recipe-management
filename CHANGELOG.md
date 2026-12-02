@@ -6,15 +6,19 @@ account menu; releasing is in [docs/deploy.md](docs/deploy.md#numbering-a-releas
 
 ## Unreleased
 
-- Security: the web server (Puma) is updated again, for five more security fixes, among them how it writes request
-  data to its logs. It also now refuses some malformed requests.
-- Security: the library behind the app's live updates (websocket-driver) is updated for a critical flaw that let
-  a crafted message corrupt data or slow the server down.
+## 1.2.0 (2026-12-02)
+
 - Put a recipe's ingredients in order: ⇅ Reorder in the form lets you drag them, as the steps already could.
 - Fixed: a recipe's ingredients keep their order. Before, changing an ingredient's amount could move it to the end
   of the list.
 - Security: Ruby is updated to 3.4.13, which fixes seven flaws, several of which could let an attacker run code on
-  the server. The web server (Puma) and a deploy tool's SSH library are updated for their security fixes too.
+  the server.
+- Security: the web server (Puma) is updated for several security fixes, among them how it writes request data to
+  its logs, and it now refuses some malformed requests.
+- Security: the library that reads requests and file uploads (Rack) is updated for five security fixes, two of
+  which could let a crafted request slow the server down.
+- Security: the library behind the app's live updates (websocket-driver) is updated for a critical flaw, where a
+  crafted message could garble the messages it carries or slow the server down.
 
 ## 1.1.0 (2026-11-08)
 
