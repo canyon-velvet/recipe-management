@@ -24,7 +24,7 @@ gem "bcrypt", "~> 3.1.7"
 gem "pagy", "~> 43.8"
 
 # Locale data (validation messages, dates) for zh-CN
-gem "rails-i18n", "~> 8.0"
+gem "rails-i18n", "~> 8.1"
 
 # Server-side markdown rendering
 gem "redcarpet", "~> 3.6"
