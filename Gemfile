@@ -52,9 +52,6 @@ gem "marcel", "~> 1.0"
 # Reduces boot times through caching; required in config/boot.rb
 gem "bootsnap", require: false
 
-# Deploy this application anywhere as a Docker container [https://kamal-deploy.org]
-gem "kamal", require: false
-
 # Add HTTP asset caching/compression and X-Sendfile acceleration to Puma [https://github.com/basecamp/thruster/]
 gem "thruster", require: false
 
@@ -79,6 +76,10 @@ end
 group :development do
   # Use console on exceptions pages [https://github.com/rails/web-console]
   gem "web-console"
+
+  # Deploy this application anywhere as a Docker container [https://kamal-deploy.org]. Render deploys the app, so the
+  # production image (built without this group) leaves Kamal and its SSH gems out, and from Kamal 2.13 the openssl gem.
+  gem "kamal", require: false
 end
 
 group :test do
