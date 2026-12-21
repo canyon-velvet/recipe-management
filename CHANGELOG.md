@@ -6,6 +6,9 @@ account menu; releasing is in [docs/deploy.md](docs/deploy.md#numbering-a-releas
 
 ## Unreleased
 
+- Security: the library Rails' HTML cleaner uses to read styles (crass) is updated for a flaw that could let
+  crafted styles slip past its checks.
+
 ## 1.2.0 (2026-12-02)
 
 - Put a recipe's ingredients in order: ⇅ Reorder in the form lets you drag them, as the steps already could.
