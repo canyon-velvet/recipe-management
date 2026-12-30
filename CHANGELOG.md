@@ -6,6 +6,10 @@ account menu; releasing is in [docs/deploy.md](docs/deploy.md#numbering-a-releas
 
 ## Unreleased
 
+- Security: the startup cache (bootsnap) is updated so it ignores cache files that another user could have
+  planted to run code as the app.
+- Security: the library that reads HTML (nokogiri) is updated for a flaw where crafted text could make it use a lot
+  of memory. In the app, only a signed-in user's own assistant messages reach it, and their length limit keeps it small.
 - Security: the library Rails' HTML cleaner uses to read styles (crass) is updated for a flaw that could let
   crafted styles slip past its checks.
 
